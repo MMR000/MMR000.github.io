@@ -55,11 +55,11 @@
       "status": "current",
       "metrics": {
         "hIndex": 3,
-        "citations": 25,
-        "publications": 20
+        "citations": 27,
+        "publications": 21
       },
-      "lastSuccess": "2026-10-26T08:54:05.774Z",
-      "lastAttempt": "2026-10-26T08:54:05.774Z",
+      "lastSuccess": "2026-11-02T11:04:59.883Z",
+      "lastAttempt": "2026-11-02T11:04:59.883Z",
       "provenance": {
         "method": "official_api",
         "orcidMatch": true,
